@@ -1,0 +1,113 @@
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: url("../../assets/img/background-login.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: black;
+    opacity: 0.4;
+    z-index: 1;
+  }
+
+  .login-container {
+    width: 500px;
+    padding: 60px 42px 30px 42px;
+    background-color: #fff;
+    border-radius: 20px;
+    z-index: 2;
+  }
+}
+
+.login-container {
+  .title-login {
+    color: #171923;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+  }
+
+  .form-login {
+    margin-top: 20px;
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .submit-login {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      height: 42px;
+      border-radius: 20px;
+      background: #1c4532;
+      color: #f7fafc;
+      font-size: 16px;
+      line-height: 1.4;
+      margin-top: 35px;
+
+      &:hover {
+        background-color: #204f39;
+      }
+    }
+
+    .sign-up {
+      margin-top: 34px;
+      color: #718096;
+      font-size: 15px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 1.5;
+      text-align: center;
+
+      a {
+        color: #1c4532;
+        font-size: 15px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 150%;
+        text-decoration-line: underline;
+      }
+    }
+  }
+
+  .back-home {
+    text-align: center;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+}
+
+.form-group {
+  label {
+    font-size: 14px;
+  }
+
+  input {
+    padding: 10px 40px 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e0;
+    background: #f7fafc;
+    box-shadow: 0px 2px 0px 0px rgba(231, 235, 238, 0.2) inset;
+  }
+
+  .eye {
+    position: absolute;
+    top: 55%;
+    right: 15px;
+    cursor: pointer;
+  }
+}

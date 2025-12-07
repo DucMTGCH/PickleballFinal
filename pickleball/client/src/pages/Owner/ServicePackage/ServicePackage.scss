@@ -1,0 +1,211 @@
+.service-package-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  .page-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #1c4532;
+  }
+
+  .current-package-card {
+    background: #f8f9fa;
+    border: 2px solid #1c4532;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+
+    h3 {
+      color: #1c4532;
+      margin-bottom: 15px;
+    }
+
+    .package-info {
+      p {
+        margin: 8px 0;
+        font-size: 16px;
+      }
+    }
+
+    .alert {
+      padding: 12px;
+      border-radius: 5px;
+      margin-top: 15px;
+
+      &.alert-warning {
+        background: #fff3cd;
+        border: 1px solid #ffc107;
+        color: #856404;
+      }
+
+      &.alert-info {
+        background: #d1ecf1;
+        border: 1px solid #0c5460;
+        color: #0c5460;
+      }
+    }
+  }
+
+  .recommended-badge {
+    background: linear-gradient(135deg, #1c4532 0%, #204f39 100%);
+    color: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  .packages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+
+    .package-card {
+      background: white;
+      border: 2px solid #e0e0e0;
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+
+      &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+      }
+
+      &.recommended {
+        border-color: #1c4532;
+        border-width: 3px;
+        position: relative;
+
+        &::before {
+          content: "⭐";
+          position: absolute;
+          top: -15px;
+          right: 20px;
+          font-size: 30px;
+        }
+      }
+
+      .package-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+
+        h3 {
+          color: #1c4532;
+          font-size: 24px;
+          margin: 0;
+        }
+
+        .badge {
+          background: #ff9800;
+          color: white;
+          padding: 5px 12px;
+          border-radius: 20px;
+          font-size: 12px;
+          font-weight: bold;
+        }
+      }
+
+      .package-price {
+        text-align: center;
+        margin: 25px 0;
+        padding: 20px;
+        background: #f8f9fa;
+        border-radius: 8px;
+
+        .price {
+          font-size: 32px;
+          font-weight: bold;
+          color: #1c4532;
+        }
+
+        .period {
+          font-size: 16px;
+          color: #666;
+          margin-left: 5px;
+        }
+      }
+
+      .package-description {
+        margin: 20px 0;
+        color: #555;
+        font-size: 14px;
+      }
+
+      .package-features {
+        margin: 25px 0;
+
+        h4 {
+          color: #1c4532;
+          margin-bottom: 15px;
+          font-size: 18px;
+        }
+
+        ul {
+          list-style: none;
+          padding: 0;
+
+          li {
+            padding: 8px 0;
+            color: #555;
+            font-size: 14px;
+          }
+        }
+      }
+
+      .package-limit {
+        text-align: center;
+        padding: 15px;
+        background: #e8f5e9;
+        border-radius: 8px;
+        margin: 20px 0;
+        color: #2e7d32;
+        font-size: 16px;
+      }
+
+      .package-actions {
+        margin-top: 25px;
+
+        .form-select {
+          width: 100%;
+          padding: 10px;
+          border: 1px solid #ddd;
+          border-radius: 5px;
+          margin-bottom: 15px;
+          font-size: 14px;
+        }
+
+        .btn {
+          width: 100%;
+          padding: 12px;
+          background: #1c4532;
+          color: white;
+          border: none;
+          border-radius: 8px;
+          font-size: 16px;
+          font-weight: bold;
+          cursor: pointer;
+          transition: background 0.3s;
+
+          &:hover:not(:disabled) {
+            background: #204f39;
+          }
+
+          &:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+          }
+        }
+      }
+    }
+  }
+}
+

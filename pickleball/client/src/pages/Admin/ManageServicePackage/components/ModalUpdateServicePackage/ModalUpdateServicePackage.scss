@@ -1,0 +1,11 @@
+.feature-input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+  align-items: center;
+
+  .form-control {
+    flex: 1;
+  }
+}
+

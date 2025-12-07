@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>payment</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="main-box">
+      <h4 class="payment-titlte">
+        payment success
+      </h4>
+      <p>
+        If you have anyquestion please contact PayOs
+        <a href="mailto:support@payos.vn">support@payos.vn</a>
+      </p>
+      <button id="return-page-btn">Back</button>
+    </div>
+    <script>
+      document.addEventListener("DOMContentLoaded", (event) => {
+        const returnPageBtn = document.getElementById("return-page-btn");
+        returnPageBtn.addEventListener("click", function () {
+          window.close();
+        });
+      });
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>

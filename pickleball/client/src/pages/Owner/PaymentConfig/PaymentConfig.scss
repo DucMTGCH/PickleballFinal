@@ -1,0 +1,99 @@
+.payment-config-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  .page-header {
+    h2 {
+      margin: 0 0 8px;
+      font-size: 24px;
+      font-weight: 600;
+    }
+
+    p {
+      margin: 0;
+      color: #555;
+
+      a {
+        color: #1e88e5;
+        text-decoration: underline;
+      }
+    }
+  }
+
+  .card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  .loading-card {
+    text-align: center;
+    font-weight: 500;
+    color: #333;
+  }
+
+  .payment-config-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+
+      label {
+        font-weight: 600;
+        color: #333;
+      }
+
+      input,
+      textarea {
+        width: 100%;
+        padding: 12px 14px;
+        border-radius: 8px;
+        border: 1px solid #d0d7de;
+        font-size: 15px;
+        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+        &:focus {
+          border-color: #1e88e5;
+          outline: none;
+          box-shadow: 0 0 0 3px rgba(30, 136, 229, 0.15);
+        }
+      }
+    }
+
+    .form-actions {
+      display: flex;
+      justify-content: flex-end;
+
+      .btn {
+        min-width: 150px;
+      }
+    }
+  }
+
+  .helper-card {
+    @extend .card;
+
+    h3 {
+      margin: 0 0 12px;
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      color: #555;
+
+      li + li {
+        margin-top: 6px;
+      }
+    }
+  }
+}
+

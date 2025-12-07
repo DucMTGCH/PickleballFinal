@@ -1,0 +1,62 @@
+.payment-success-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1c4532 0%, #204f39 100%);
+  padding: 20px;
+
+  .payment-card {
+    background: white;
+    border-radius: 15px;
+    padding: 50px;
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+
+    .success-icon,
+    .error-icon,
+    .loading-icon {
+      font-size: 80px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      color: #1c4532;
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      color: #555;
+      font-size: 16px;
+      margin: 10px 0;
+      line-height: 1.6;
+    }
+
+    .redirect-message {
+      color: #888;
+      font-size: 14px;
+      font-style: italic;
+    }
+
+    .btn {
+      margin-top: 30px;
+      padding: 12px 30px;
+      background: #1c4532;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+
+      &:hover {
+        background: #204f39;
+      }
+    }
+  }
+}
+

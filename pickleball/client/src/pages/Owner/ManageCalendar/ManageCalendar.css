@@ -1,0 +1,208 @@
+.calendar-container {
+  height: 100%;
+}
+
+.fc {
+  width: 90%;
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.fc .fc-col-header-cell-cushion {
+  color: black;
+  text-decoration: none;
+}
+
+.fc-toolbar-title {
+  font-size: 1.5em !important;
+  font-weight: 600 !important;
+  color: #333;
+}
+
+.fc-button {
+  background: #007bff !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 8px 16px !important;
+  font-weight: 500 !important;
+}
+
+.fc-button:hover {
+  background: #0056b3 !important;
+}
+
+.fc-direction-ltr .fc-button-group > .fc-button:not(:first-child) {
+  display: none;
+}
+
+.fc-timegrid-event .fc-event-main {
+  overflow: hidden;
+  padding: 0;
+}
+
+.fc-timegrid-slot {
+  height: 50px !important;
+  border-color: #e5e5e5 !important;
+}
+
+.fc-timegrid-slot-label {
+  font-weight: 500;
+  color: #666;
+}
+
+.fc .time-slot-button {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  padding: 8px;
+  color: #333;
+}
+
+.time-slot-button:hover {
+  background: rgba(0, 123, 255, 0.1);
+}
+
+.booking-summary-overlay {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.326);
+}
+
+.booking-summary {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  min-width: 300px;
+  z-index: 2;
+}
+
+.booking-summary h3 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 1.2em;
+  text-align: center;
+  font-weight: bold;
+}
+
+.booking-summary p {
+  margin: 12px 0;
+}
+
+.booking-summary strong {
+  color: #666666;
+}
+
+.booking-summary .booked-status {
+  color: green;
+}
+
+.booking-summary .available-status {
+  color: blue;
+}
+
+.action-btn {
+  display: flex;
+  gap: 0 10px;
+  margin-top: 25px;
+}
+
+.action-btn .btn {
+  flex: 1;
+}
+
+.btn-closed {
+  width: 100%;
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: 500;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-book:hover {
+  background: #0056b3;
+}
+
+/* BookingCalendar.css */
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 5px 10px;
+  color: #666;
+}
+
+.close-button:hover {
+  color: #333;
+}
+
+.event-container {
+  padding: 4px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  background-color: #d4edda;
+}
+
+.event-container.booked {
+  background-color: #f8d7da;
+}
+
+.event-container .event-status {
+  font-weight: bold;
+  color: #246b08;
+  font-size: 14px;
+}
+
+.event-container .event-content {
+  font-weight: bold;
+  font-size: 14px;
+  color: black;
+}
+
+.event-content p {
+  margin: 3px 0 0;
+}
+
+/* Điều chỉnh chiều cao của event */
+.fc-timegrid-event {
+  border: none;
+}
+
+/* Đảm bảo text no bị overflow */
+.fc-event-title {
+  white-space: normal !important;
+}
+
+.group-status {
+  display: flex;
+}
+
+.group-status .item-status {
+  margin-left: 10px;
+  display: flex;
+  gap: 0 5px;
+}
