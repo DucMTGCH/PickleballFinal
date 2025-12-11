@@ -80,12 +80,40 @@ app.use("/api/pm",paymentOS) ;
 app.use("/api/pmo", paymentOwner);
 
 app.use("/api/field_availability", fieldAvailabilityRoutes);
+app.use("/api/auth", authRoutes);
 app.use('/', express.static('public'));
 app.get("/", (req, res) => {
   res.send("Project");
 });
 
 app.use("/api/auth", authRoutes);
+if (process.env.NODE_ENV === "production") {
+  
+  // 1. Xác định đường dẫn đến thư mục build của Client
+  // __dirname đang ở thư mục server, cần lùi ra ngoài rồi vào client/dist
+  const clientBuildPath = path.join(__dirname, '..', 'client', 'dist');
+
+  // 2. Yêu cầu Express phục vụ các file tĩnh (CSS, JS, Images)
+  app.use(express.static(clientBuildPath));
+
+  // 3. Với mọi request KHÔNG PHẢI API, trả về file index.html của React
+  app.get("*", (req, res) => {
+    // Bỏ qua các request bắt đầu bằng /api
+    if (req.originalUrl.startsWith("/api")) {
+        return res.status(404).json({ message: "API route not found" });
+    }
+    res.sendFile(path.join(clientBuildPath, "index.html"));
+  });
+
+  console.log(`📦 Serving Static Files from: ${clientBuildPath}`);
+} else {
+    // Giữ nguyên đoạn code Dev của bạn
+    app.use('/', express.static('public'));
+    app.get("/", (req, res) => {
+        res.send("Project");
+    });
+    console.log("🚧 Running in Development Mode");
+}
 
 const httpServer = createServer(app);
 

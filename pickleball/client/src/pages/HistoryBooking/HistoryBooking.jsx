@@ -52,7 +52,7 @@ function HistoryBooking() {
               <td>{booking.gio_dat}</td>
               <td>{booking.ngay_dat}</td>
               <td>{booking.khung_gio}</td>
-              <td>{booking.tong_tien.toLocaleString("vi-VN")} <VND></VND></td>
+              <td>{booking.tong_tien.toLocaleString("vi-VN")} </td>
             </tr>
           ))}
         </tbody>
